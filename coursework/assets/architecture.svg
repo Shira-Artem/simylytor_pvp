@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="458.928pt" height="240.192pt" viewBox="0 0 458.928 240.192" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T16:00:41.360812</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 240.192 
+L 458.928 240.192 
+L 458.928 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.547585 52.3584 
+L 421.380415 52.3584 
+Q 425.227292 52.3584 425.227292 50.404431 
+L 425.227292 24.785723 
+Q 425.227292 22.831754 421.380415 22.831754 
+L 37.547585 22.831754 
+Q 33.700708 22.831754 33.700708 24.785723 
+L 33.700708 50.404431 
+Q 33.700708 52.3584 37.547585 52.3584 
+z
+" clip-path="url(#pe51097d074)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.547585 102.293169 
+L 421.380415 102.293169 
+Q 425.227292 102.293169 425.227292 100.3392 
+L 425.227292 74.720492 
+Q 425.227292 72.766523 421.380415 72.766523 
+L 37.547585 72.766523 
+Q 33.700708 72.766523 33.700708 74.720492 
+L 33.700708 100.3392 
+Q 33.700708 102.293169 37.547585 102.293169 
+z
+" clip-path="url(#pe51097d074)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.547585 156.570092 
+L 421.380415 156.570092 
+Q 425.227292 156.570092 425.227292 154.616123 
+L 425.227292 128.997415 
+Q 425.227292 127.043446 421.380415 127.043446 
+L 37.547585 127.043446 
+Q 33.700708 127.043446 33.700708 128.997415 
+L 33.700708 154.616123 
+Q 33.700708 156.570092 37.547585 156.570092 
+z
+" clip-path="url(#pe51097d074)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.547585 208.675938 
+L 421.380415 208.675938 
+Q 425.227292 208.675938 425.227292 206.721969 
+L 425.227292 181.103262 
+Q 425.227292 179.149292 421.380415 179.149292 
+L 37.547585 179.149292 
+Q 33.700708 179.149292 33.700708 181.103262 
+L 33.700708 206.721969 
+Q 33.700708 208.675938 37.547585 208.675938 
+z
+" clip-path="url(#pe51097d074)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="229.464" y="40.193124" transform="rotate(-0 229.464 40.193124)">Пользователь: параметры, N, seed</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="229.464" y="90.127893" transform="rotate(-0 229.464 90.127893)">Представление: app.py и charts.py</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="229.464" y="144.404816" transform="rotate(-0 229.464 144.404816)">Вычисления: simulation, analytics, balancing</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="229.464" y="196.510662" transform="rotate(-0 229.464 196.510662)">Предметная модель: engine.py и models.py</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.464 53.708008 
+Q 229.464 62.564443 229.464 70.302844 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 231.664 65.902844 
+L 229.464 70.302844 
+L 227.264 65.902844 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 229.464 103.642248 
+Q 229.464 114.668767 229.464 124.577252 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 231.664 120.177252 
+L 229.464 124.577252 
+L 227.264 120.177252 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 229.464 157.921556 
+Q 229.464 167.860877 229.464 176.682164 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 231.664 172.282164 
+L 229.464 176.682164 
+L 227.264 172.282164 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe51097d074">
+   <rect x="7.2" y="7.2" width="444.528" height="225.792"/>
+  </clipPath>
+ </defs>
+</svg>

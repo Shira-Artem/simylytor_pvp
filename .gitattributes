@@ -1,0 +1,6 @@
+# Keep source and experiment bytes stable for the saved SHA-256 manifests.
+* -text
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary

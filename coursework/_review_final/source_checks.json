@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "record": "ГОСТ 7.32–2017. Система стандартов по информации, библиотечному и издательскому делу. Отчет о научно-исследовательской работе. Структура и правила оформления. — Введ. 2018–07–01.",
+    "url": "https://cs.msu.ru/sites/cmc/files/docs/2021-11gost_7.32-2017.pdf",
+    "access_date": "11.12.2026",
+    "verification": "Официальный экземпляр ГОСТ на сайте МГУ; название и дата введения"
+  },
+  {
+    "id": 2,
+    "record": "ГОСТ Р 7.0.100–2018. Система стандартов по информации, библиотечному и издательскому делу. Библиографическая запись. Библиографическое описание. Общие требования и правила составления. — Введ. 2019–07–01.",
+    "url": "https://protect.gost.ru/gost/details/389dfd5a-535a-458a-81c3-14b729b1cee1",
+    "access_date": "11.12.2026",
+    "verification": "Карточка Росстандарта: название, статус и 01.07.2019"
+  },
+  {
+    "id": 3,
+    "record": "ГОСТ Р 7.0.5–2008. Система стандартов по информации, библиотечному и издательскому делу. Библиографическая ссылка. Общие требования и правила составления. — Москва : Стандартинформ, 2008.",
+    "url": "https://mf.bmstu.ru/assets/info/dissovet/documents/docs/GOST_R_7.0.5-2008.pdf",
+    "access_date": "11.12.2026",
+    "verification": "Официальное издание: Москва, Стандартинформ, 2008"
+  },
+  {
+    "id": 4,
+    "record": "Schell, J. The Art of Game Design: A Book of Lenses / J. Schell. — 3rd ed. — Boca Raton : A K Peters/CRC Press, 2019.",
+    "url": "https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059",
+    "access_date": "11.12.2026",
+    "verification": "Каталог CRC Press и издательское превью/CIP: Jesse Schell, 3rd ed., 2019, Boca Raton"
+  },
+  {
+    "id": 5,
+    "record": "Millington, I. AI for Games / I. Millington. — 3rd ed. — Boca Raton : CRC Press, 2019. — DOI 10.1201/9781351053303.",
+    "url": "https://doi.org/10.1201/9781351053303",
+    "access_date": "11.12.2026",
+    "verification": "Crossref DOI: Ian Millington, CRC Press, 18.03.2019; издательская электронная версия"
+  },
+  {
+    "id": 6,
+    "record": "Sutton, R. S. Reinforcement Learning: An Introduction / R. S. Sutton, A. G. Barto. — 2nd ed. — Cambridge, MA : The MIT Press, 2018.",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "access_date": "11.12.2026",
+    "verification": "MIT Press: Sutton и Barto, 2nd ed., 2018"
+  },
+  {
+    "id": 7,
+    "record": "Metropolis, N. The Monte Carlo Method / N. Metropolis, S. Ulam // Journal of the American Statistical Association. — 1949. — Vol. 44, no. 247. — P. 335–341. — DOI 10.1080/01621459.1949.10483310.",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1949.10483310",
+    "access_date": "11.12.2026",
+    "verification": "Журнал/издатель, PubMed и экземпляр первичной статьи: Metropolis и Ulam, 44(247), 335–341, 1949"
+  },
+  {
+    "id": 8,
+    "record": "Robert, C. P. Monte Carlo Statistical Methods / C. P. Robert, G. Casella. — 2nd ed. — New York : Springer, 2004. — DOI 10.1007/978-1-4757-4145-2.",
+    "url": "https://link.springer.com/book/10.1007/978-1-4757-4145-2",
+    "access_date": "11.12.2026",
+    "verification": "Springer: Robert и Casella, 2nd ed., 2004, DOI"
+  },
+  {
+    "id": 9,
+    "record": "Bergstra, J. Random Search for Hyper-Parameter Optimization / J. Bergstra, Y. Bengio // Journal of Machine Learning Research. — 2012. — Vol. 13. — P. 281–305.",
+    "url": "https://www.jmlr.org/papers/v13/bergstra12a.html",
+    "access_date": "11.12.2026",
+    "verification": "JMLR: Bergstra и Bengio, 13(10), 281–305, 2012"
+  },
+  {
+    "id": 10,
+    "record": "Streamlit. Documentation. API reference.",
+    "url": "https://docs.streamlit.io/develop/api-reference",
+    "access_date": "11.12.2026",
+    "verification": "Официальная API reference Streamlit"
+  },
+  {
+    "id": 11,
+    "record": "The pandas development team. pandas documentation. User Guide.",
+    "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+    "access_date": "11.12.2026",
+    "verification": "Официальное руководство pandas"
+  },
+  {
+    "id": 12,
+    "record": "Plotly Technologies Inc. Plotly Python Open Source Graphing Library.",
+    "url": "https://plotly.com/python/",
+    "access_date": "11.12.2026",
+    "verification": "Официальная документация Plotly Python"
+  },
+  {
+    "id": 13,
+    "record": "pytest development team. pytest documentation.",
+    "url": "https://docs.pytest.org/en/stable/",
+    "access_date": "11.12.2026",
+    "verification": "Официальная документация pytest"
+  },
+  {
+    "id": 14,
+    "record": "Python Software Foundation. Python 3.14 documentation. random — Generate pseudo-random numbers.",
+    "url": "https://docs.python.org/3.14/library/random.html",
+    "access_date": "11.12.2026",
+    "verification": "Официальная документация Python 3.14, random"
+  },
+  {
+    "id": 15,
+    "record": "Wilson, E. B. Probable Inference, the Law of Succession, and Statistical Inference / E. B. Wilson // Journal of the American Statistical Association. — 1927. — Vol. 22, no. 158. — P. 209–212. — DOI 10.1080/01621459.1927.10502953.",
+    "url": "https://www.jhanley.biostat.mcgill.ca/c607/ch08/wilson_jasa_1927.pdf",
+    "access_date": "11.12.2026",
+    "verification": "Издатель/JSTOR и журнальные реквизиты: Wilson, 22(158), 209–212, 1927, DOI"
+  },
+  {
+    "id": 16,
+    "record": "NIST/SEMATECH. e-Handbook of Statistical Methods. Section 7.2.4.1: Confidence intervals.",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "access_date": "11.12.2026",
+    "verification": "NIST/SEMATECH: section 7.2.4.1, Confidence intervals"
+  }
+]

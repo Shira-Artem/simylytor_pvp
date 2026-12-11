@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="458.928pt" height="282.528pt" viewBox="0 0 458.928 282.528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T16:00:41.922506</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 282.528 
+L 458.928 282.528 
+L 458.928 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 56.781969 40.200369 
+L 376.500185 40.200369 
+Q 380.347062 40.200369 380.347062 37.880031 
+L 380.347062 17.770431 
+Q 380.347062 15.450092 376.500185 15.450092 
+L 56.781969 15.450092 
+Q 52.935092 15.450092 52.935092 17.770431 
+L 52.935092 37.880031 
+Q 52.935092 40.200369 56.781969 40.200369 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 56.781969 81.450831 
+L 376.500185 81.450831 
+Q 380.347062 81.450831 380.347062 79.130492 
+L 380.347062 59.020892 
+Q 380.347062 56.700554 376.500185 56.700554 
+L 56.781969 56.700554 
+Q 52.935092 56.700554 52.935092 59.020892 
+L 52.935092 79.130492 
+Q 52.935092 81.450831 56.781969 81.450831 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.606308 110.326154 
+L 216.641077 98.724462 
+L 310.675846 110.326154 
+L 216.641077 121.927846 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 56.781969 166.529908 
+L 376.500185 166.529908 
+Q 380.347062 166.529908 380.347062 164.209569 
+L 380.347062 144.099969 
+Q 380.347062 141.779631 376.500185 141.779631 
+L 56.781969 141.779631 
+Q 52.935092 141.779631 52.935092 144.099969 
+L 52.935092 164.209569 
+Q 52.935092 166.529908 56.781969 166.529908 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 56.781969 207.780369 
+L 376.500185 207.780369 
+Q 380.347062 207.780369 380.347062 205.460031 
+L 380.347062 185.350431 
+Q 380.347062 183.030092 376.500185 183.030092 
+L 56.781969 183.030092 
+Q 52.935092 183.030092 52.935092 185.350431 
+L 52.935092 205.460031 
+Q 52.935092 207.780369 56.781969 207.780369 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 56.781969 261.9216 
+L 376.500185 261.9216 
+Q 380.347062 261.9216 380.347062 259.601262 
+L 380.347062 239.491662 
+Q 380.347062 237.171323 376.500185 237.171323 
+L 56.781969 237.171323 
+Q 52.935092 237.171323 52.935092 239.491662 
+L 52.935092 259.601262 
+Q 52.935092 261.9216 56.781969 261.9216 
+z
+" clip-path="url(#p0c3c5c807f)" style="fill: #f6f6f6; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="30.423278" transform="rotate(-0 216.641077 30.423278)">Проверить N, seed, пару классов</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="71.673739" transform="rotate(-0 216.641077 71.673739)">Создать master Random(seed); i = 0</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="112.924201" transform="rotate(-0 216.641077 112.924201)">i &lt; N?</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="156.837972" transform="rotate(-0 216.641077 156.837972)">Получить seed боя; simulate_battle без журнала</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="198.088434" transform="rotate(-0 216.641077 198.088434)">Сохранить результат; i += 1; обновить прогресс</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="216.641077" y="252.144508" transform="rotate(-0 216.641077 252.144508)">Вернуть Experiment</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 216.641077 41.422852 
+Q 216.641077 48.447189 216.641077 54.353491 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 218.841077 49.953491 
+L 216.641077 54.353491 
+L 214.441077 49.953491 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 216.641077 82.673314 
+Q 216.641077 89.69765 216.641077 95.603953 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 218.841077 91.203953 
+L 216.641077 95.603953 
+L 214.441077 91.203953 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 216.641077 123.92944 
+Q 216.641077 132.243239 216.641077 139.439004 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 218.841077 135.039004 
+L 216.641077 139.439004 
+L 214.441077 135.039004 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 216.641077 167.752391 
+Q 216.641077 174.776727 216.641077 180.68303 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 218.841077 176.28303 
+L 216.641077 180.68303 
+L 214.441077 176.28303 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="225.189692" y="128.373231" transform="rotate(-0 225.189692 128.373231)">да</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 312.674862 110.326154 
+Q 364.10419 110.326154 414.415484 110.326154 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 410.015484 108.126154 
+L 414.415484 110.326154 
+L 410.015484 112.526154 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_13">
+     <path d="M 368.019 111.043556 
+L 385.403062 111.043556 
+L 385.403062 101.323556 
+L 368.019 101.323556 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="368.379" y="108.521446" transform="rotate(-0 368.379 108.521446)">нет</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 417.533538 112.327276 
+Q 417.533538 179.938127 417.533538 246.430944 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 419.733538 242.030944 
+L 417.533538 246.430944 
+L 415.333538 242.030944 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 415.537783 249.546462 
+Q 398.300811 249.546462 382.181873 249.546462 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 386.581873 251.746462 
+L 382.181873 249.546462 
+L 386.581873 247.346462 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 214.638669 207.006923 
+Q 126.880283 207.006923 40.23993 207.006923 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 44.63993 209.206923 
+L 40.23993 207.006923 
+L 44.63993 204.806923 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 37.120154 205.00946 
+Q 37.120154 158.66902 37.120154 113.446615 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 34.920154 117.846615 
+L 37.120154 113.446615 
+L 39.320154 117.846615 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 39.121127 110.326154 
+Q 79.863719 110.326154 119.488278 110.326154 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 115.088278 108.126154 
+L 119.488278 110.326154 
+L 115.088278 112.526154 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0c3c5c807f">
+   <rect x="7.2" y="7.2" width="444.528" height="268.128"/>
+  </clipPath>
+ </defs>
+</svg>

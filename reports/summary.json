@@ -1,0 +1,421 @@
+{
+  "generated_local_date": "2026-12-04",
+  "environment": {
+    "python": "3.14.3",
+    "streamlit": "1.68.0",
+    "pandas": "3.1.2",
+    "plotly": "6.9.0",
+    "pytest": "9.2.0"
+  },
+  "baseline": {
+    "battles": 1000,
+    "seed": 38,
+    "draws": 0,
+    "draw_rate": 0.0,
+    "mean_duration": 8.223999999999997,
+    "mean_winner_hp": 325.6555983418787,
+    "mean_total_damage": 1724.3444016581213,
+    "fighters": {
+      "Воин": {
+        "wins": 993,
+        "win_rate": 0.993,
+        "win_rate_ci95": [
+          0.9856216845342334,
+          0.9966051315990092
+        ],
+        "mean_damage": 849.5639980261211,
+        "mean_attacks": 7.396,
+        "total_attacks": 7396,
+        "critical_hits": 784,
+        "observed_crit_rate": 0.10600324499729584,
+        "mean_remaining_hp": 325.21959636799977,
+        "damage_per_attack": 114.86803650975136,
+        "aggregate_dps": 103.30301532418791
+      },
+      "Ассасин": {
+        "wins": 7,
+        "win_rate": 0.007,
+        "win_rate_ci95": [
+          0.0033948684009907646,
+          0.014378315465766588
+        ],
+        "mean_damage": 874.7804036320003,
+        "mean_attacks": 11.853,
+        "total_attacks": 11853,
+        "critical_hits": 3505,
+        "observed_crit_rate": 0.29570572850755084,
+        "mean_remaining_hp": 0.4360019738789306,
+        "damage_per_attack": 73.80244694440229,
+        "aggregate_dps": 106.36921250389113
+      }
+    }
+  },
+  "after": {
+    "battles": 1000,
+    "seed": 38,
+    "draws": 0,
+    "draw_rate": 0.0,
+    "mean_duration": 10.581111111111113,
+    "mean_winner_hp": 116.29237937132064,
+    "mean_total_damage": 2231.2076206286793,
+    "fighters": {
+      "Воин": {
+        "wins": 533,
+        "win_rate": 0.533,
+        "win_rate_ci95": [
+          0.5020104989134991,
+          0.5637369350264544
+        ],
+        "mean_damage": 1100.6424264499926,
+        "mean_attacks": 9.272,
+        "total_attacks": 9272,
+        "critical_hits": 982,
+        "observed_crit_rate": 0.10591026747195859,
+        "mean_remaining_hp": 69.43480582131336,
+        "damage_per_attack": 118.70604254206134,
+        "aggregate_dps": 104.019550961356
+      },
+      "Ассасин": {
+        "wins": 467,
+        "win_rate": 0.467,
+        "win_rate_ci95": [
+          0.4362630649735458,
+          0.4979895010865009
+        ],
+        "mean_damage": 1130.5651941786864,
+        "mean_attacks": 15.566,
+        "total_attacks": 15566,
+        "critical_hits": 4601,
+        "observed_crit_rate": 0.2955801104972376,
+        "mean_remaining_hp": 46.85757355000726,
+        "damage_per_attack": 72.63042491190328,
+        "aggregate_dps": 106.84749288678123
+      }
+    }
+  },
+  "validation_baseline": {
+    "battles": 1000,
+    "seed": 130401,
+    "draws": 0,
+    "draw_rate": 0.0,
+    "mean_duration": 8.238222222222221,
+    "mean_winner_hp": 318.6159259494841,
+    "mean_total_damage": 1731.384074050516,
+    "fighters": {
+      "Воин": {
+        "wins": 995,
+        "win_rate": 0.995,
+        "win_rate_ci95": [
+          0.9883490446266249,
+          0.9978624644726756
+        ],
+        "mean_damage": 849.7269276988651,
+        "mean_attacks": 7.411,
+        "total_attacks": 7411,
+        "critical_hits": 744,
+        "observed_crit_rate": 0.10039131021454595,
+        "mean_remaining_hp": 318.34285364834903,
+        "damage_per_attack": 114.65752633907233,
+        "aggregate_dps": 103.14445335144836
+      },
+      "Ассасин": {
+        "wins": 5,
+        "win_rate": 0.005,
+        "win_rate_ci95": [
+          0.0021375355273244596,
+          0.011650955373375113
+        ],
+        "mean_damage": 881.6571463516509,
+        "mean_attacks": 11.876,
+        "total_attacks": 11876,
+        "critical_hits": 3596,
+        "observed_crit_rate": 0.3027955540586056,
+        "mean_remaining_hp": 0.27307230113497155,
+        "damage_per_attack": 74.23856065608378,
+        "aggregate_dps": 107.02031610332406
+      }
+    }
+  },
+  "holdout_baseline": {
+    "battles": 1000,
+    "seed": 155959,
+    "draws": 0,
+    "draw_rate": 0.0,
+    "mean_duration": 8.275555555555554,
+    "mean_winner_hp": 314.86893679659204,
+    "mean_total_damage": 1735.1310632034078,
+    "fighters": {
+      "Воин": {
+        "wins": 995,
+        "win_rate": 0.995,
+        "win_rate_ci95": [
+          0.9883490446266249,
+          0.9978624644726756
+        ],
+        "mean_damage": 849.7539476236868,
+        "mean_attacks": 7.444,
+        "total_attacks": 7444,
+        "critical_hits": 740,
+        "observed_crit_rate": 0.09940891993551854,
+        "mean_remaining_hp": 314.6228844202788,
+        "damage_per_attack": 114.15286776245122,
+        "aggregate_dps": 102.68240505656797
+      },
+      "Ассасин": {
+        "wins": 5,
+        "win_rate": 0.005,
+        "win_rate_ci95": [
+          0.0021375355273244596,
+          0.011650955373375113
+        ],
+        "mean_damage": 885.377115579721,
+        "mean_attacks": 11.931,
+        "total_attacks": 11931,
+        "critical_hits": 3603,
+        "observed_crit_rate": 0.30198642192607494,
+        "mean_remaining_hp": 0.24605237631315466,
+        "damage_per_attack": 74.20812300559224,
+        "aggregate_dps": 106.98703061516501
+      }
+    }
+  },
+  "holdout_after": {
+    "battles": 1000,
+    "seed": 155959,
+    "draws": 0,
+    "draw_rate": 0.0,
+    "mean_duration": 10.62111111111111,
+    "mean_winner_hp": 109.20755824189119,
+    "mean_total_damage": 2238.2924417581085,
+    "fighters": {
+      "Воин": {
+        "wins": 511,
+        "win_rate": 0.511,
+        "win_rate_ci95": [
+          0.4800349634365892,
+          0.5418808478767286
+        ],
+        "mean_damage": 1099.9312985370052,
+        "mean_attacks": 9.3,
+        "total_attacks": 9300,
+        "critical_hits": 915,
+        "observed_crit_rate": 0.09838709677419355,
+        "mean_remaining_hp": 61.63885677889644,
+        "damage_per_attack": 118.27218263838766,
+        "aggregate_dps": 103.5608503696312
+      },
+      "Ассасин": {
+        "wins": 489,
+        "win_rate": 0.489,
+        "win_rate_ci95": [
+          0.4581191521232714,
+          0.5199650365634109
+        ],
+        "mean_damage": 1138.3611432211035,
+        "mean_attacks": 15.631,
+        "total_attacks": 15631,
+        "critical_hits": 4683,
+        "observed_crit_rate": 0.29959695476936854,
+        "mean_remaining_hp": 47.56870146299475,
+        "damage_per_attack": 72.8271475414947,
+        "aggregate_dps": 107.17910125525611
+      }
+    }
+  },
+  "candidates_tested": 48,
+  "validation_candidates": 6,
+  "search_n": 300,
+  "search_seed": 104767,
+  "proposals": [
+    {
+      "rank": 1,
+      "class": "Ассасин",
+      "field": "hp",
+      "old_value": 850,
+      "new_value": 1147.5,
+      "search_summary": {
+        "battles": 300,
+        "seed": 104767,
+        "draws": 0,
+        "draw_rate": 0.0,
+        "mean_duration": 10.691851851851853,
+        "mean_winner_hp": 96.6112034759875,
+        "mean_total_damage": 2250.888796524013,
+        "fighters": {
+          "Воин": {
+            "wins": 156,
+            "win_rate": 0.52,
+            "win_rate_ci95": [
+              0.4635710820137406,
+              0.5759231991372775
+            ],
+            "mean_damage": 1108.5698189620327,
+            "mean_attacks": 9.373333333333333,
+            "total_attacks": 2812,
+            "critical_hits": 275,
+            "observed_crit_rate": 0.09779516358463727,
+            "mean_remaining_hp": 57.6810224380204,
+            "damage_per_attack": 118.26847286223679,
+            "aggregate_dps": 103.68361199935876
+          },
+          "Ассасин": {
+            "wins": 144,
+            "win_rate": 0.48,
+            "win_rate_ci95": [
+              0.42407680086272237,
+              0.5364289179862594
+            ],
+            "mean_damage": 1142.3189775619796,
+            "mean_attacks": 15.733333333333333,
+            "total_attacks": 4720,
+            "critical_hits": 1379,
+            "observed_crit_rate": 0.29216101694915253,
+            "mean_remaining_hp": 38.930181037967095,
+            "damage_per_attack": 72.6050197602953,
+            "aggregate_dps": 106.8401426983977
+          }
+        }
+      },
+      "validation_summary": {
+        "battles": 1000,
+        "seed": 130401,
+        "draws": 0,
+        "draw_rate": 0.0,
+        "mean_duration": 10.598222222222223,
+        "mean_winner_hp": 106.04325925466554,
+        "mean_total_damage": 2241.456740745334,
+        "fighters": {
+          "Воин": {
+            "wins": 497,
+            "win_rate": 0.497,
+            "win_rate_ci95": [
+              0.4660816352651897,
+              0.5279413252857236
+            ],
+            "mean_damage": 1099.6338969527544,
+            "mean_attacks": 9.263,
+            "total_attacks": 9263,
+            "critical_hits": 928,
+            "observed_crit_rate": 0.10018352585555436,
+            "mean_remaining_hp": 58.177156207419934,
+            "damage_per_attack": 118.71250102048519,
+            "aggregate_dps": 103.75644838311236
+          },
+          "Ассасин": {
+            "wins": 503,
+            "win_rate": 0.503,
+            "win_rate_ci95": [
+              0.4720586747142764,
+              0.5339183647348104
+            ],
+            "mean_damage": 1141.82284379258,
+            "mean_attacks": 15.616,
+            "total_attacks": 15616,
+            "critical_hits": 4776,
+            "observed_crit_rate": 0.30584016393442626,
+            "mean_remaining_hp": 47.86610304724561,
+            "damage_per_attack": 73.11877841909453,
+            "aggregate_dps": 107.73720533981822
+          }
+        }
+      },
+      "score_improvement": 0.984
+    },
+    {
+      "rank": 2,
+      "class": "Ассасин",
+      "field": "attack_speed",
+      "old_value": 1.5,
+      "new_value": 2.025,
+      "search_summary": {
+        "battles": 300,
+        "seed": 104767,
+        "draws": 0,
+        "draw_rate": 0.0,
+        "mean_duration": 7.868724279835391,
+        "mean_winner_hp": 107.26432834973494,
+        "mean_total_damage": 1942.7356716502652,
+        "fighters": {
+          "Воин": {
+            "wins": 155,
+            "win_rate": 0.5166666666666667,
+            "win_rate_ci95": [
+              0.4602663137927717,
+              0.5726455871664101
+            ],
+            "mean_damage": 809.0440308321383,
+            "mean_attacks": 6.823333333333333,
+            "total_attacks": 2047,
+            "critical_hits": 214,
+            "observed_crit_rate": 0.10454323400097704,
+            "mean_remaining_hp": 66.3083591818732,
+            "damage_per_attack": 118.57020481174476,
+            "aggregate_dps": 102.81768709388089
+          },
+          "Ассасин": {
+            "wins": 145,
+            "win_rate": 0.48333333333333334,
+            "win_rate_ci95": [
+              0.4273544128335898,
+              0.5397336862072283
+            ],
+            "mean_damage": 1133.6916408181269,
+            "mean_attacks": 15.563333333333333,
+            "total_attacks": 4669,
+            "critical_hits": 1383,
+            "observed_crit_rate": 0.29620903833797385,
+            "mean_remaining_hp": 40.95596916786171,
+            "damage_per_attack": 72.84375503222061,
+            "aggregate_dps": 144.07565959876828
+          }
+        }
+      },
+      "validation_summary": {
+        "battles": 1000,
+        "seed": 130401,
+        "draws": 0,
+        "draw_rate": 0.0,
+        "mean_duration": 7.861111111111111,
+        "mean_winner_hp": 108.35205209405378,
+        "mean_total_damage": 1941.6479479059462,
+        "fighters": {
+          "Воин": {
+            "wins": 523,
+            "win_rate": 0.523,
+            "win_rate_ci95": [
+              0.4920142012545935,
+              0.553809767855071
+            ],
+            "mean_damage": 806.2090963451205,
+            "mean_attacks": 6.832,
+            "total_attacks": 6832,
+            "critical_hits": 688,
+            "observed_crit_rate": 0.10070257611241218,
+            "mean_remaining_hp": 64.56114843917425,
+            "damage_per_attack": 118.00484431281039,
+            "aggregate_dps": 102.55663416404361
+          },
+          "Ассасин": {
+            "wins": 477,
+            "win_rate": 0.477,
+            "win_rate_ci95": [
+              0.44619023214492903,
+              0.5079857987454065
+            ],
+            "mean_damage": 1135.438851560826,
+            "mean_attacks": 15.547,
+            "total_attacks": 15547,
+            "critical_hits": 4690,
+            "observed_crit_rate": 0.3016659162539397,
+            "mean_remaining_hp": 43.79090365487953,
+            "damage_per_attack": 73.03266556640033,
+            "aggregate_dps": 144.43745108194253
+          }
+        }
+      },
+      "score_improvement": 0.944
+    }
+  ],
+  "message": "Подтверждено предложений: 2. Изменения проверены отдельно от поисковой выборки.",
+  "simulation_battles_total": 25700
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "classes": [
+    {"name": "Воин", "hp": 1200, "attack": 125, "defense": 28, "attack_speed": 0.9, "crit_chance": 0.10, "crit_multiplier": 1.8},
+    {"name": "Ассасин", "hp": 850, "attack": 85, "defense": 12, "attack_speed": 1.5, "crit_chance": 0.30, "crit_multiplier": 2.0}
+  ],
+  "settings": {"max_duration": 120, "damage_variance": 0.10}
+}

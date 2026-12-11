@@ -1,0 +1,617 @@
+{
+  "pages": 46,
+  "pages_before_appendices": 38,
+  "appendix_pages": 8,
+  "figures": 16,
+  "tables": 17,
+  "equations": 16,
+  "sources": 16,
+  "toc_entries": 44,
+  "placeholders": [
+    "[название факультета]",
+    "[название кафедры]",
+    "[ФИО студента]",
+    "[номер группы]",
+    "[ФИО преподавателя]",
+    "[должность преподавателя]",
+    "[ФИО члена комиссии 1]",
+    "[ФИО члена комиссии 2]",
+    "[ФИО члена комиссии 3]",
+    "[ФИО нормоконтролёра]"
+  ],
+  "margins_twips": {
+    "left": 1701,
+    "right": 850,
+    "top": 1134,
+    "bottom": 1134
+  },
+  "source_files_unchanged": 43,
+  "heading_checks": [
+    {
+      "level": 1,
+      "number": "",
+      "title": "ВВЕДЕНИЕ",
+      "page": 3,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "1",
+      "title": "АНАЛИЗ ПРЕДМЕТНОЙ ОБЛАСТИ",
+      "page": 5,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.1",
+      "title": "Понятие игрового баланса и его значение в компьютерных играх",
+      "page": 5,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.2",
+      "title": "Игровой искусственный интеллект и автономное поведение персонажей",
+      "page": 5,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.3",
+      "title": "Методы моделирования боевых взаимодействий",
+      "page": 6,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.4",
+      "title": "Применение метода Монте-Карло для исследования игровых систем",
+      "page": 7,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.5",
+      "title": "Методы автоматизированного поиска параметров игрового баланса",
+      "page": 7,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "1.6",
+      "title": "Постановка задачи и требования к разрабатываемой системе",
+      "page": 8,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "2",
+      "title": "ПРОЕКТИРОВАНИЕ СИСТЕМЫ СИМУЛЯЦИИ БОЁВ",
+      "page": 9,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.1",
+      "title": "Функциональные и нефункциональные требования",
+      "page": 9,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.2",
+      "title": "Выбор технологий разработки",
+      "page": 9,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.3",
+      "title": "Архитектура программной системы",
+      "page": 10,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.4",
+      "title": "Модель игровых классов и их характеристики",
+      "page": 11,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.5",
+      "title": "Математическая модель боевых взаимодействий",
+      "page": 12,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.6",
+      "title": "Алгоритм событийной симуляции боя",
+      "page": 13,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.7",
+      "title": "Алгоритм массового моделирования",
+      "page": 14,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.8",
+      "title": "Методы статистической обработки результатов",
+      "page": 15,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "2.9",
+      "title": "Алгоритм автоматического подбора игрового баланса",
+      "page": 17,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "3",
+      "title": "РЕАЛИЗАЦИЯ ПРОГРАММНОГО ПРОДУКТА",
+      "page": 19,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.1",
+      "title": "Структура программного проекта",
+      "page": 19,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.2",
+      "title": "Реализация модели игровых персонажей",
+      "page": 19,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.3",
+      "title": "Реализация боевого движка",
+      "page": 20,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.4",
+      "title": "Реализация массовой симуляции",
+      "page": 20,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.5",
+      "title": "Реализация аналитического модуля",
+      "page": 20,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.6",
+      "title": "Реализация алгоритма автоматической балансировки",
+      "page": 21,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.7",
+      "title": "Разработка пользовательского интерфейса",
+      "page": 21,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "3.8",
+      "title": "Реализация экспорта результатов",
+      "page": 25,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "4",
+      "title": "ЭКСПЕРИМЕНТАЛЬНОЕ ИССЛЕДОВАНИЕ И ТЕСТИРОВАНИЕ",
+      "page": 26,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.1",
+      "title": "Методика проведения экспериментов",
+      "page": 26,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.2",
+      "title": "Исходные характеристики игровых классов",
+      "page": 26,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.3",
+      "title": "Результаты исходной серии из 1000 боёв",
+      "page": 27,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.4",
+      "title": "Анализ причин выявленного дисбаланса",
+      "page": 28,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.5",
+      "title": "Автоматизированный подбор параметров",
+      "page": 29,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.6",
+      "title": "Оценка двух предложенных вариантов балансировки",
+      "page": 30,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.7",
+      "title": "Повторное моделирование после корректировки характеристик",
+      "page": 30,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.8",
+      "title": "Независимая проверка результатов",
+      "page": 33,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.9",
+      "title": "Функциональное и автоматизированное тестирование",
+      "page": 33,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 2,
+      "number": "4.10",
+      "title": "Анализ эффективности и ограничения разработанной системы",
+      "page": 34,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "ЗАКЛЮЧЕНИЕ",
+      "page": 36,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ",
+      "page": 37,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "ПРИЛОЖЕНИЕ А — Ключевые фрагменты исходного кода",
+      "page": 39,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "ПРИЛОЖЕНИЕ Б — Руководство пользователя",
+      "page": 41,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "ПРИЛОЖЕНИЕ В — Дополнительные результаты экспериментов",
+      "page": 43,
+      "pdf_heading_found": true
+    },
+    {
+      "level": 1,
+      "number": "",
+      "title": "ПРИЛОЖЕНИЕ Г — Материалы тестирования",
+      "page": 45,
+      "pdf_heading_found": true
+    }
+  ],
+  "footer_checks": [
+    {
+      "page": 1,
+      "footer_numbers": []
+    },
+    {
+      "page": 2,
+      "footer_numbers": [
+        "2"
+      ]
+    },
+    {
+      "page": 3,
+      "footer_numbers": [
+        "3"
+      ]
+    },
+    {
+      "page": 4,
+      "footer_numbers": [
+        "4"
+      ]
+    },
+    {
+      "page": 5,
+      "footer_numbers": [
+        "5"
+      ]
+    },
+    {
+      "page": 6,
+      "footer_numbers": [
+        "6"
+      ]
+    },
+    {
+      "page": 7,
+      "footer_numbers": [
+        "7"
+      ]
+    },
+    {
+      "page": 8,
+      "footer_numbers": [
+        "8"
+      ]
+    },
+    {
+      "page": 9,
+      "footer_numbers": [
+        "9"
+      ]
+    },
+    {
+      "page": 10,
+      "footer_numbers": [
+        "10"
+      ]
+    },
+    {
+      "page": 11,
+      "footer_numbers": [
+        "11"
+      ]
+    },
+    {
+      "page": 12,
+      "footer_numbers": [
+        "12"
+      ]
+    },
+    {
+      "page": 13,
+      "footer_numbers": [
+        "13"
+      ]
+    },
+    {
+      "page": 14,
+      "footer_numbers": [
+        "14"
+      ]
+    },
+    {
+      "page": 15,
+      "footer_numbers": [
+        "15"
+      ]
+    },
+    {
+      "page": 16,
+      "footer_numbers": [
+        "16"
+      ]
+    },
+    {
+      "page": 17,
+      "footer_numbers": [
+        "17"
+      ]
+    },
+    {
+      "page": 18,
+      "footer_numbers": [
+        "18"
+      ]
+    },
+    {
+      "page": 19,
+      "footer_numbers": [
+        "19"
+      ]
+    },
+    {
+      "page": 20,
+      "footer_numbers": [
+        "20"
+      ]
+    },
+    {
+      "page": 21,
+      "footer_numbers": [
+        "21"
+      ]
+    },
+    {
+      "page": 22,
+      "footer_numbers": [
+        "22"
+      ]
+    },
+    {
+      "page": 23,
+      "footer_numbers": [
+        "23"
+      ]
+    },
+    {
+      "page": 24,
+      "footer_numbers": [
+        "24"
+      ]
+    },
+    {
+      "page": 25,
+      "footer_numbers": [
+        "25"
+      ]
+    },
+    {
+      "page": 26,
+      "footer_numbers": [
+        "26"
+      ]
+    },
+    {
+      "page": 27,
+      "footer_numbers": [
+        "27"
+      ]
+    },
+    {
+      "page": 28,
+      "footer_numbers": [
+        "28"
+      ]
+    },
+    {
+      "page": 29,
+      "footer_numbers": [
+        "29"
+      ]
+    },
+    {
+      "page": 30,
+      "footer_numbers": [
+        "30"
+      ]
+    },
+    {
+      "page": 31,
+      "footer_numbers": [
+        "31"
+      ]
+    },
+    {
+      "page": 32,
+      "footer_numbers": [
+        "32"
+      ]
+    },
+    {
+      "page": 33,
+      "footer_numbers": [
+        "33"
+      ]
+    },
+    {
+      "page": 34,
+      "footer_numbers": [
+        "34"
+      ]
+    },
+    {
+      "page": 35,
+      "footer_numbers": [
+        "35"
+      ]
+    },
+    {
+      "page": 36,
+      "footer_numbers": [
+        "36"
+      ]
+    },
+    {
+      "page": 37,
+      "footer_numbers": [
+        "37"
+      ]
+    },
+    {
+      "page": 38,
+      "footer_numbers": [
+        "38"
+      ]
+    },
+    {
+      "page": 39,
+      "footer_numbers": [
+        "39"
+      ]
+    },
+    {
+      "page": 40,
+      "footer_numbers": [
+        "40"
+      ]
+    },
+    {
+      "page": 41,
+      "footer_numbers": [
+        "41"
+      ]
+    },
+    {
+      "page": 42,
+      "footer_numbers": [
+        "42"
+      ]
+    },
+    {
+      "page": 43,
+      "footer_numbers": [
+        "43"
+      ]
+    },
+    {
+      "page": 44,
+      "footer_numbers": [
+        "44"
+      ]
+    },
+    {
+      "page": 45,
+      "footer_numbers": [
+        "45"
+      ]
+    },
+    {
+      "page": 46,
+      "footer_numbers": [
+        "46"
+      ]
+    }
+  ],
+  "docx_sha256": "4488df9e22145f8436e0c9b24850f7a7eb08017c725868d57b9a63b24ec97207",
+  "pdf_sha256": "d805ca30e138ca033dae788d42290aa60f65b3fb84e99f2ce87740f2eb1e19be"
+}

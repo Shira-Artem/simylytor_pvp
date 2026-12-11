@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-11",
+  "method": "Ручной просмотр страниц PDF, экспортированного Microsoft Word 16.0; Poppler 110 dpi. Неизменившиеся страницы сверены по SHA-256 с ранее просмотренными изображениями, изменённые просмотрены повторно.",
+  "docx_sha256": "4488df9e22145f8436e0c9b24850f7a7eb08017c725868d57b9a63b24ec97207",
+  "pdf_sha256": "d805ca30e138ca033dae788d42290aa60f65b3fb84e99f2ce87740f2eb1e19be",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e98724189d269740ba6e24b3a8535bc20ab274e0dff7b1d818cdcbb0eefc4c3c",
+      "visually_inspected": true
+    },
+    {
+      "page": 2,
+      "sha256": "f5e66e3747899a349947ddc45e2e8a01303cff07e0cbba9dc0a8eae844fd280f",
+      "visually_inspected": true
+    },
+    {
+      "page": 3,
+      "sha256": "9c3e4ba0404d37165dcef1ba1db18076e34e7a074505aa5d44b4c219777edd18",
+      "visually_inspected": true
+    },
+    {
+      "page": 4,
+      "sha256": "3e1c710d0d76fbc9c7d68910647e244233df010c3862b4023470199561e16a3a",
+      "visually_inspected": true
+    },
+    {
+      "page": 5,
+      "sha256": "8199e803cbf408c807130873ab12f2ecdbc0f4ace04486b09b8d8f9bd16c393d",
+      "visually_inspected": true
+    },
+    {
+      "page": 6,
+      "sha256": "ac1c80306c0df71e3dc7e616e43b3717685455f160534faa16495e4eb54016fe",
+      "visually_inspected": true
+    },
+    {
+      "page": 7,
+      "sha256": "f28521f26e5626bab3514153352600c858a69ee6066c69b2a2a5c7a4ab06c821",
+      "visually_inspected": true
+    },
+    {
+      "page": 8,
+      "sha256": "20108585b3202a300c7a6f93b173bd9a4336850f2540ee82af7a8d234acd39e7",
+      "visually_inspected": true
+    },
+    {
+      "page": 9,
+      "sha256": "5a70b0f383eb02e34c2ee132a3b3b13f8f55f717234a37cbc6862092b93d71b8",
+      "visually_inspected": true
+    },
+    {
+      "page": 10,
+      "sha256": "94a2c5ee382408c4154a280e32f9a3242f434b25b86eb86e1f5b4cfb4b4e77f3",
+      "visually_inspected": true
+    },
+    {
+      "page": 11,
+      "sha256": "375fa83525d374b60d02cddf4e95f8eb549fdcc2e761ad4c4ec971791a339ab6",
+      "visually_inspected": true
+    },
+    {
+      "page": 12,
+      "sha256": "c758cd9f54a16ed5f0262ba3d82b8adf55b0a6a33967099085a95df93f5448f0",
+      "visually_inspected": true
+    },
+    {
+      "page": 13,
+      "sha256": "b5869cebd166969619847c28d34fa63279fb70e698ea70b5b7186bb640d47311",
+      "visually_inspected": true
+    },
+    {
+      "page": 14,
+      "sha256": "3d9e99c90c3cf08d551eea525acd95da6b00fea198df639903ede62b1c74fc2d",
+      "visually_inspected": true
+    },
+    {
+      "page": 15,
+      "sha256": "958c64681ce1bce56c4c6a9b60589b6e6e0de0ae5d87ea7f82a930ee62fa1490",
+      "visually_inspected": true
+    },
+    {
+      "page": 16,
+      "sha256": "6ba229b8fb96eb0a5152f39600a8b99b95576581aacbfe573bf7953759b0252f",
+      "visually_inspected": true
+    },
+    {
+      "page": 17,
+      "sha256": "2a917b0e529a7c3758e5bc93c3e827d8f2e132717614a1c120d7e2759ac3ce89",
+      "visually_inspected": true
+    },
+    {
+      "page": 18,
+      "sha256": "94ab28f24289c6fdc674c16122820dc28b980e2ca1c3739e480379a93698bdea",
+      "visually_inspected": true
+    },
+    {
+      "page": 19,
+      "sha256": "8aee3a1e60a39721d8f3b141381a57ac02b73f315f32a4cd46b2220c963c9919",
+      "visually_inspected": true
+    },
+    {
+      "page": 20,
+      "sha256": "20a6efc674bff0342a1545e00266cb98730792e8c04f84fac114b0315972c665",
+      "visually_inspected": true
+    },
+    {
+      "page": 21,
+      "sha256": "d9ea671f93d21262f344b45f43e3ae473ec1f86d806a0759ff7caf3d121418dd",
+      "visually_inspected": true
+    },
+    {
+      "page": 22,
+      "sha256": "47d1d0e966d51329d566a44eeea192385fa1a539a92f204563060af020e4781c",
+      "visually_inspected": true
+    },
+    {
+      "page": 23,
+      "sha256": "3db7ec446f5718ff520be902515a4cd710cb79b548a3af83d65ac101f8ec90db",
+      "visually_inspected": true
+    },
+    {
+      "page": 24,
+      "sha256": "a5156daba4f1e58964739093855dfe667742096a9ca4f5406b39c9b6a581de6b",
+      "visually_inspected": true
+    },
+    {
+      "page": 25,
+      "sha256": "7831fc436c13bfaec170aea80a72bca9cf2539e9be96e2cbb2a1d6523bc227da",
+      "visually_inspected": true
+    },
+    {
+      "page": 26,
+      "sha256": "a13350661bc908deba40455d50846694e15e21f2272f13376ec08abcaf40bb45",
+      "visually_inspected": true
+    },
+    {
+      "page": 27,
+      "sha256": "3fffbcb56213fa8723cb8feea609224d8bd6a55dd0092df04809b08ee6813a78",
+      "visually_inspected": true
+    },
+    {
+      "page": 28,
+      "sha256": "d32314b49772e62902ebb76f8d7f08d8f0a7ce80512d509f3a9831af224da254",
+      "visually_inspected": true
+    },
+    {
+      "page": 29,
+      "sha256": "0a89d6b8821f8bde28669f28449cc022b456724a57d08cf1e970b6e91c827a0d",
+      "visually_inspected": true
+    },
+    {
+      "page": 30,
+      "sha256": "173c69232f739588265bc07e9cbfee91299afe5e1202ca392380f054657b1d36",
+      "visually_inspected": true
+    },
+    {
+      "page": 31,
+      "sha256": "e03846fcb17e1cf3f9240534e17e4c22ecc9a5ef570eec18a4662995612e7e80",
+      "visually_inspected": true
+    },
+    {
+      "page": 32,
+      "sha256": "f987999d9d55f8da8796465558408892d65d83694b4d5d8b51f1b58137c90d6a",
+      "visually_inspected": true
+    },
+    {
+      "page": 33,
+      "sha256": "7ec1bc904114ee9a8b23e6193d5f8d3b77fb644197a8927b883fa083877bc729",
+      "visually_inspected": true
+    },
+    {
+      "page": 34,
+      "sha256": "517df9b00d7f1287c7919980794e976ac90f6992aaa32fda9bed10a8f2ab2412",
+      "visually_inspected": true
+    },
+    {
+      "page": 35,
+      "sha256": "b2dac92d69bb7ec7d3347aaf1b92da606b3376a0fe56774b37cce26c8976eacc",
+      "visually_inspected": true
+    },
+    {
+      "page": 36,
+      "sha256": "36379bf938f5e19e37ae5432646b7b544e8f2ebb098fced61db14e268f0fa6ae",
+      "visually_inspected": true
+    },
+    {
+      "page": 37,
+      "sha256": "50b677197f4549ecd44b3c8666d6300ba5b724e7f884d856133ea9a13d1aa1c2",
+      "visually_inspected": true
+    },
+    {
+      "page": 38,
+      "sha256": "ca43ccc09dac48869ed16e9976527417756c459a6500d15b7537afdbb4880b3f",
+      "visually_inspected": true
+    },
+    {
+      "page": 39,
+      "sha256": "f3ea136942a9fa3cf0bd839af5889b4753adf68c7778f3553b2550175d71ed9a",
+      "visually_inspected": true
+    },
+    {
+      "page": 40,
+      "sha256": "53c08cfc18b2cc172fb547e1e1759c6a06feea21fd37b63dd678dba12afb28d6",
+      "visually_inspected": true
+    },
+    {
+      "page": 41,
+      "sha256": "f60677d084a9102d4b95c3e19debfc37bd44dd49eff0f2c8870af1f878f581f9",
+      "visually_inspected": true
+    },
+    {
+      "page": 42,
+      "sha256": "7d53367be9f9181a8b47e8287132e80033743acd732b5ca4aba2b5c66f09ebe5",
+      "visually_inspected": true
+    },
+    {
+      "page": 43,
+      "sha256": "a02de3168cb5d10a8b11d772b181c41e4a94d1937c9d2c73cf534d26e233b073",
+      "visually_inspected": true
+    },
+    {
+      "page": 44,
+      "sha256": "592282ccdc0b3a59ac33a4ab7195e6e9ee72bc73861af71132919d8ad43e0e17",
+      "visually_inspected": true
+    },
+    {
+      "page": 45,
+      "sha256": "42b557b4b678a7f162f3dbe11c68e956f7557c2a552ad429210e41df66b8dd44",
+      "visually_inspected": true
+    },
+    {
+      "page": 46,
+      "sha256": "a208c6b85bbe731de3996b1a26d7d7c0a98ca5bddbcd1d6e323db01c9275cb78",
+      "visually_inspected": true
+    }
+  ],
+  "caption_numbers": {
+    "Figure": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "Table": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "all_exhibits_referenced": true,
+  "no_unresolved_ref_bookmarks": true,
+  "citation_first_mentions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "bibliography_hyperlinks": 16,
+  "findings": "Исправлены переносы, шапки таблиц, соединения блок-схем и читаемость снимков. Пустых страниц, наложений и обрезанного содержательного текста в итоговой версии не обнаружено."
+}

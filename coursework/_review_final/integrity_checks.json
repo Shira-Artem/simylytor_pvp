@@ -1,0 +1,43 @@
+{
+  "backup_docx_exact_sha256": "9ce8026f4bc2d8491c816ae47934b439aa064bba9b62937e842ce7d490ae6fd2",
+  "backup_pdf_exact_sha256": "bc0d42b20cc76a3735160182dcd4eec840a8baca4e13ff819da14ca873cde542",
+  "editable_equations_preserved": 16,
+  "equation_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "equations_identical_to_stage2": true,
+  "comments_and_tracked_changes": 0,
+  "equation_texts": [
+    "ti = ki + 1si",
+    "Bi = Ai · U(1 - v, 1 + v)",
+    "Qij = max(0, Bi - Dj)",
+    "Ci = 1{r < ci},   r ∼ U[0, 1)",
+    "Rij = Qij · [1 + Ci(qi - 1)]",
+    "dij = min(Rij, hj)",
+    "hj,new = max(0, hj,old - dij)",
+    "p̂i = WiN",
+    "p̂D = LN,   p̂A + p̂B + p̂D = 1",
+    "T = ΣTrN,   di = Σdi,rN",
+    "a = 1 + z2N,   m = p̂ + z22Na",
+    "r = za · p̂(1 - p̂)N + z24N2",
+    "CI95% = [max(0, m - r), min(1, m + r)]",
+    "S = |p̂A - p̂B| + p̂D",
+    "x' = clip(x + δ · max(|x|, b) · f, xmin, xmax)",
+    "DPSi ≈ si(Ai - Dj)[1 + ci(qi - 1)]"
+  ]
+}

@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.coverage
+reports/local/
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.idea/
+.vscode/
+# Temporary document rendering and authoring outputs
+coursework/_review/pages/
+coursework/_review_final/pages/
+coursework/_review_final/before*.docx
+coursework/_review_final/russian_text.txt
+.publication-*

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "text": "ГОСТ 7.32–2017. Система стандартов по информации, библиотечному и издательскому делу. Отчет о научно-исследовательской работе. Структура и правила оформления. — Введ. 2018–07–01.",
+    "url": "https://cs.msu.ru/sites/cmc/files/docs/2021-11gost_7.32-2017.pdf",
+    "use": "Общая структура, страницы, таблицы и рисунки; введение"
+  },
+  {
+    "id": 2,
+    "text": "ГОСТ Р 7.0.100–2018. Система стандартов по информации, библиотечному и издательскому делу. Библиографическая запись. Библиографическое описание. Общие требования и правила составления. — Введ. 2019–07–01.",
+    "url": "https://protect.gost.ru/gost/details/389dfd5a-535a-458a-81c3-14b729b1cee1",
+    "use": "Описание источников; введение и список литературы"
+  },
+  {
+    "id": 3,
+    "text": "ГОСТ Р 7.0.5–2008. Система стандартов по информации, библиотечному и издательскому делу. Библиографическая ссылка. Общие требования и правила составления. — Москва : Стандартинформ, 2008.",
+    "url": "https://mf.bmstu.ru/assets/info/dissovet/documents/docs/GOST_R_7.0.5-2008.pdf",
+    "use": "Затекстовые ссылки в квадратных скобках; введение"
+  },
+  {
+    "id": 4,
+    "text": "Schell, J. The Art of Game Design: A Book of Lenses / J. Schell. — 3rd ed. — Boca Raton : A K Peters/CRC Press, 2019.",
+    "url": "https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059",
+    "use": "Баланс и асимметричные игровые системы; подраздел 1.1"
+  },
+  {
+    "id": 5,
+    "text": "Millington, I. AI for Games / I. Millington. — 3rd ed. — Boca Raton : CRC Press, 2019.",
+    "url": "https://www.routledge.com/Artificial-Intelligence-for-Games/Millington-Funge/p/book/9781138483972",
+    "use": "Игровой ИИ, конечные автоматы, деревья поведения; подраздел 1.2"
+  },
+  {
+    "id": 6,
+    "text": "Sutton, R. S. Reinforcement Learning: An Introduction / R. S. Sutton, A. G. Barto. — 2nd ed. — Cambridge, MA : The MIT Press, 2018.",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "use": "Отличие обучения от заданной политики; подраздел 1.2"
+  },
+  {
+    "id": 7,
+    "text": "Metropolis, N. The Monte Carlo Method / N. Metropolis, S. Ulam // Journal of the American Statistical Association. — 1949. — Vol. 44, no. 247. — P. 335–341. — DOI 10.1080/01621459.1949.10483310.",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1949.10483310",
+    "use": "Основания статистического моделирования; подраздел 1.4"
+  },
+  {
+    "id": 8,
+    "text": "Robert, C. P. Monte Carlo Statistical Methods / C. P. Robert, G. Casella. — 2nd ed. — New York : Springer, 2004. — DOI 10.1007/978-1-4757-4145-2.",
+    "url": "https://link.springer.com/book/10.1007/978-1-4757-4145-2",
+    "use": "Оценивание и случайная погрешность; подраздел 1.4"
+  },
+  {
+    "id": 9,
+    "text": "Bergstra, J. Random Search for Hyper-Parameter Optimization / J. Bergstra, Y. Bengio // Journal of Machine Learning Research. — 2012. — Vol. 13. — P. 281–305.",
+    "url": "https://www.jmlr.org/papers/v13/bergstra12a.html",
+    "use": "Ограничения сеточного поиска; подраздел 1.5"
+  },
+  {
+    "id": 10,
+    "text": "Streamlit. Documentation. API reference.",
+    "url": "https://docs.streamlit.io/develop/api-reference",
+    "use": "Формы, сессия и элементы интерфейса; подразделы 2.2 и 3.7"
+  },
+  {
+    "id": 11,
+    "text": "The pandas development team. pandas documentation. User Guide.",
+    "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+    "use": "DataFrame, агрегация и CSV; подразделы 2.2 и 3.5"
+  },
+  {
+    "id": 12,
+    "text": "Plotly Technologies Inc. Plotly Python Open Source Graphing Library.",
+    "url": "https://plotly.com/python/",
+    "use": "Интерактивные графики; подразделы 2.2 и 3.7"
+  },
+  {
+    "id": 13,
+    "text": "pytest development team. pytest documentation.",
+    "url": "https://docs.pytest.org/en/stable/",
+    "use": "Fixtures, параметризация и проверки; подраздел 4.9"
+  },
+  {
+    "id": 14,
+    "text": "Python Software Foundation. Python 3.14 documentation. random — Generate pseudo-random numbers.",
+    "url": "https://docs.python.org/3.14/library/random.html",
+    "use": "Локальный Random и seed; подразделы 2.7 и 3.4"
+  },
+  {
+    "id": 15,
+    "text": "Wilson, E. B. Probable Inference, the Law of Succession, and Statistical Inference / E. B. Wilson // Journal of the American Statistical Association. — 1927. — Vol. 22, no. 158. — P. 209–212. — DOI 10.1080/01621459.1927.10502953.",
+    "url": "https://www.jhanley.biostat.mcgill.ca/c607/ch08/wilson_jasa_1927.pdf",
+    "use": "Интервал доли побед; подразделы 2.8 и 4.8"
+  },
+  {
+    "id": 16,
+    "text": "NIST/SEMATECH. e-Handbook of Statistical Methods. Section 7.2.4.1: Confidence intervals.",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "use": "Интерпретация интервала Уилсона; подраздел 2.8"
+  }
+]
